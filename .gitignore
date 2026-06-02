@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Database (données locales)
+bibliotheque.db
+
+# Fichiers temporaires Word
+~$*.docx
+
+# Dossiers temporaires
+unpacked_v2/
+unpacked_rapport/
+
+# Scripts de génération temporaires
+update_link.py
+insert_annex.py
+generer_rapport.py
+generer_rapport_final.py
+generer_recap.py
